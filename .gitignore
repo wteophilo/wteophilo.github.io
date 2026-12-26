@@ -40,3 +40,4 @@ yarn-debug.log*
 /_site/docker-compose
 /_site/Makefile
 
+/.jekyll-cache
