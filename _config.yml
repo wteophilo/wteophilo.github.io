@@ -20,7 +20,7 @@ social-email: wteophilo@gmail.com
 discus-identifier: wteophilo-github-io
 
 # Tracker
-google-analytics: G-1YKG4J4241
+google_analytics: G-1YKG4J4241
 
 # Build Settings
 markdown: kramdown
