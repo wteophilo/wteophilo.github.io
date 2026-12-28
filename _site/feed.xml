@@ -1,4 +1,90 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://wteophilo.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://wteophilo.github.io/" rel="alternate" type="text/html" /><updated>2026-12-27T22:39:35+00:00</updated><id>https://wteophilo.github.io/feed.xml</id><title type="html">Willian Teophilo</title><subtitle>Willian Teophilo</subtitle><author><name>Willian Teophilo</name></author><entry><title type="html">Template Histórias de Usuário</title><link href="https://wteophilo.github.io/2022/03/30/template-historias-usuario.html" rel="alternate" type="text/html" title="Template Histórias de Usuário" /><published>2022-03-30T19:42:00+00:00</published><updated>2022-03-30T19:42:00+00:00</updated><id>https://wteophilo.github.io/2022/03/30/template-historias-usuario</id><content type="html" xml:base="https://wteophilo.github.io/2022/03/30/template-historias-usuario.html"><![CDATA[<p>Começamos um nova feature do produto e o time estava animado para iniciar essa feature, após algumas semanas as entregas estavam sendo feitas, porem algo estava me chamando a atenção. A cada entrega dessa feature mais e mais bugs estavam sendo abertos durante a etapada de desenvolvimento.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://wteophilo.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://wteophilo.github.io/" rel="alternate" type="text/html" /><updated>2026-12-28T19:06:56+00:00</updated><id>https://wteophilo.github.io/feed.xml</id><title type="html">Willian Teophilo</title><subtitle>Willian Teophilo</subtitle><author><name>Willian Teophilo</name></author><entry><title type="html">Social Network Analysis - Parte 1</title><link href="https://wteophilo.github.io/2026/12/26/sna-parte1.html" rel="alternate" type="text/html" title="Social Network Analysis - Parte 1" /><published>2026-12-26T21:41:00+00:00</published><updated>2026-12-26T21:41:00+00:00</updated><id>https://wteophilo.github.io/2026/12/26/sna-parte1</id><content type="html" xml:base="https://wteophilo.github.io/2026/12/26/sna-parte1.html"><![CDATA[<p>Recentemente, eu iniciei uma pós em Análise de Dados e IA e, bom, vou aproveitar esse momento para escrever um pouco sobre o que estou aprendendo. Como é um assunto longo e complexo, eu vou dividir esse post em outras partes.</p>
+
+<p>Vou falar um pouco sobre:</p>
+
+<ul>
+  <li>O que é SNA?</li>
+  <li>Tipos de redes</li>
+  <li>Comunidades</li>
+  <li>Papéis</li>
+</ul>
+
+<h3 id="o-que-é-social-network-analysis">O que é Social Network Analysis?</h3>
+
+<p>Apesar do nome, Social Network Analysis não tem tanto a ver com redes sociais. A SNA é o estudo das estruturas sociais compostas por nós e links.</p>
+
+<ul>
+  <li><strong>Nós</strong>: são geralmente indivíduos ou entidades ligados por links.</li>
+  <li><strong>Links</strong>: são um ou mais tipos de interdependência, como e-mails, contatos telefônicos, transações financeiras, endereços, etc.</li>
+</ul>
+
+<p><img src="/assets/img/sna_1/grafo.png" alt="grafo.png" /></p>
+
+<p>Levando para o lado computacional podemos utilizar a estrutura de dados de grafos para representar um SNA.</p>
+
+<h3 id="tipos-de-redes">Tipos de redes</h3>
+
+<p>As redes podem ser direcionadas (directed) ou não direcionadas (undirected):</p>
+
+<ul>
+  <li><strong>Não direcionada (undirected)</strong>: não há distinção entre os nós conectados por um link ou seja, a relação é mútua e não tem direção definida.</li>
+  <li><strong>Direcionada (directed)</strong>: existe uma direção na relação entre os nós. Por exemplo, o nó A liga 100 vezes para o nó B (mas isso não significa que o nó B ligue de volta para o nó A).</li>
+</ul>
+
+<p><img src="/assets/img/sna_1/Direcionado-Nao_Direcionado.png" alt="Direcionado-Nao Direcionado.png" /></p>
+
+<h3 id="comunidades">Comunidades</h3>
+
+<p>Um dos objetivos mais importantes na análise de redes é a detecção de estruturas conhecidas como <strong>comunidades</strong>. De forma intuitiva, elas são grupos de nós que estão mais fortemente conectados entre si do que com o restante da rede.</p>
+
+<p>Dentro da sua comunidade, cada nó desempenha um papel específico e apresenta diversas métricas de relacionamento — como centralidade (tema que vou abordar em posts futuros), número de conexões, entre outras.</p>
+
+<p><img src="/assets/img/sna_1/comunidade.jpeg" alt="comunidade.jpeg" /></p>
+
+<h3 id="papéis">Papéis</h3>
+
+<p>Dentro de uma rede, podemos identificar os seguintes papéis:</p>
+
+<h4 id="lider">Lider</h4>
+
+<p>É o nó por onde passa o menor caminho dentro da comunidade (ponto central). Usando o exemplo da telefonia, seria um número com alta conectividade recíproca com os demais números daquela mesma comunidade.</p>
+
+<p><img src="/assets/img/sna_1/Lder.png" alt="Líder.png" /></p>
+
+<h4 id="seguidor">Seguidor</h4>
+
+<p>É um nó com conexão direta ao líder. No mesmo exemplo, trata-se de um número telefônico que apresenta um comportamento semelhante ao do líder, mas em menor magnitude.</p>
+
+<p><img src="/assets/img/sna_1/Seguidor.png" alt="Seguidor.png" /></p>
+
+<h4 id="marginal-1">Marginal 1</h4>
+
+<p>Nó com perfil similar ao do seguidor, porém sem proximidade direta com o líder.</p>
+
+<p><img src="/assets/img/sna_1/Marginal_1.png" alt="Marginal 1.png" /></p>
+
+<h4 id="marginal-2">Marginal 2</h4>
+
+<p>Mantém-se à margem da comunidade e não apresenta características dos outros papéis, possuindo baixa proximidade e escassas relações recíprocas.</p>
+
+<p><img src="/assets/img/sna_1/Marginal_2.png" alt="Marginal.png" /></p>
+
+<p>Os próximos passos é falarmos um pouco mais sobre métricas. Como, por exemplo:</p>
+
+<ul>
+  <li>Degree</li>
+  <li>Degree Ponderado</li>
+  <li>Clustering Coefficient</li>
+  <li>Closeness</li>
+  <li>Betweenness</li>
+</ul>
+
+<p>Por enquanto é só isso, nos vemos na próxima.</p>
+
+<p>Referências:</p>
+
+<p><a href="https://users.ime.usp.br/~pf/algoritmos_para_grafos/aulas/paths-and-cycles.html">https://users.ime.usp.br/~pf/algoritmos_para_grafos/aulas/paths-and-cycles.html</a>
+<a href="https://en.wikipedia.org/wiki/Social_network_analysis">https://en.wikipedia.org/wiki/Social_network_analysis</a></p>]]></content><author><name>Willian Teophilo</name></author><category term="Data Science" /><summary type="html"><![CDATA[Recentemente, eu iniciei uma pós em Análise de Dados e IA e, bom, vou aproveitar esse momento para escrever um pouco sobre o que estou aprendendo. Como é um assunto longo e complexo, eu vou dividir esse post em outras partes.]]></summary></entry><entry><title type="html">Template Histórias de Usuário</title><link href="https://wteophilo.github.io/2022/03/30/template-historias-usuario.html" rel="alternate" type="text/html" title="Template Histórias de Usuário" /><published>2022-03-30T19:42:00+00:00</published><updated>2022-03-30T19:42:00+00:00</updated><id>https://wteophilo.github.io/2022/03/30/template-historias-usuario</id><content type="html" xml:base="https://wteophilo.github.io/2022/03/30/template-historias-usuario.html"><![CDATA[<p>Começamos um nova feature do produto e o time estava animado para iniciar essa feature, após algumas semanas as entregas estavam sendo feitas, porem algo estava me chamando a atenção. A cada entrega dessa feature mais e mais bugs estavam sendo abertos durante a etapada de desenvolvimento.</p>
 
 <p>Durante uma retrospectiva com time foi dito que a forma como as <a href="https://agilementoring.wordpress.com/tag/user-story/">histórias</a> estavam sendo escritas eram um pouco confusas ou faltavam informações. Assim identificamos a cauza raíz do problema e como plano de ação me dei uma tarefa para ajudar o time com uma maneira de melhorar a forma de escrita das histórias e durante a minha pesquisa encontrei o <a href="https://www.amazon.com.br/dp/B097C9RHF7/ref=sr_1_4?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&amp;dchild=1&amp;keywords=pbb&amp;qid=1623867809&amp;sr=8-4">Product Backlog Building</a>.</p>
 
@@ -1057,48 +1143,4 @@ Contém todas as dependências do projeto.</p>
 <h3 id="babel">Babel</h3>
 <p>Mas quem faz essa transformação dos arquivos? O Vuejs utiliza o transpilador <a href="https://babeljs.io/">Babel</a> basicamente transcreve código escrito em ES2015(ecmascript 6) para ES5(ecmascript 5) garantindo assim compatibilidade entre os browsers.</p>
 
-<p>Por enquanto é só isso, nos vemos na próxima.</p>]]></content><author><name>Willian Teophilo</name></author><category term="vuejs" /><summary type="html"><![CDATA[Vamos começar pela estrutura do Vuejs, a estrutura do projeto vai depender muito do template escolhido durante a criação do projeto...]]></summary></entry><entry><title type="html">RSpec-It vs Xit</title><link href="https://wteophilo.github.io/2018/04/14/rspec-it-vs-xit.html" rel="alternate" type="text/html" title="RSpec-It vs Xit" /><published>2018-04-14T12:41:00+00:00</published><updated>2018-04-14T12:41:00+00:00</updated><id>https://wteophilo.github.io/2018/04/14/rspec-it-vs-xit</id><content type="html" xml:base="https://wteophilo.github.io/2018/04/14/rspec-it-vs-xit.html"><![CDATA[<p>Hoje vamos falar um pouco mais sobre o rspec e como pular alguns testes…
-Calma a ideia não é burlar nossos testes mas as vezes estamos focados em uma feature e os testes quebram em outros locais…sei que você vai voltar e resolver o problema ;).</p>
-
-<p>Sabemos que quando declaramos um novo teste e não o preenchemos o log é exibido como pendente.</p>
-
-<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="n">it</span> <span class="s2">"Deve fazer alguma coisa"</span></code></pre></figure>
-
-<p>Resultado:</p>
-
-<figure class="highlight"><pre><code class="language-powershell" data-lang="powershell"><span class="n">Pending:</span><span class="w"> </span><span class="p">(</span><span class="n">Failures</span><span class="w"> </span><span class="nx">listed</span><span class="w"> </span><span class="nx">here</span><span class="w"> </span><span class="nx">are</span><span class="w"> </span><span class="nx">expected</span><span class="w"> </span><span class="nx">and</span><span class="w"> </span><span class="nx">do</span><span class="w"> </span><span class="nx">not</span><span class="w"> </span><span class="nx">affect</span><span class="w"> </span><span class="nx">your</span><span class="w"> </span><span class="nx">suite</span><span class="s1">'s status)
-
-  1) Calculator#sum Deve fazer algo
-     # Not yet implemented</span></code></pre></figure>
-
-<p>Agora para pularmos um item de nossos testes é necessário apenas adicionarmos o comando <strong>xit</strong> ao invés do it na descrição do teste. Abaixo existe um treço de código mostrando o compartamento do xit:</p>
-
-<figure class="highlight"><pre><code class="language-ruby" data-lang="ruby"><span class="nb">require</span> <span class="s2">"calculator"</span>
-
-<span class="n">describe</span> <span class="no">Calculator</span> <span class="k">do</span>
-	<span class="n">subject</span><span class="p">(</span><span class="ss">:calc</span><span class="p">){</span><span class="n">described_class</span><span class="p">.</span><span class="nf">new</span><span class="p">()}</span>
-	<span class="n">context</span> <span class="s2">"#sum"</span> <span class="k">do</span>
-		<span class="n">it</span> <span class="s2">"with positive numbers"</span> <span class="k">do</span> 
-			<span class="n">result</span> <span class="o">=</span> <span class="n">calc</span><span class="p">.</span><span class="nf">sum</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="mi">7</span><span class="p">)</span>
-			<span class="n">expect</span><span class="p">(</span><span class="n">result</span><span class="p">).</span><span class="nf">to</span> <span class="n">eq</span><span class="p">(</span><span class="mi">12</span><span class="p">)</span>
-		<span class="k">end</span>
-
-		<span class="n">xit</span> <span class="s2">"with negative and positive numbers"</span> <span class="k">do</span>
-			<span class="n">result</span> <span class="o">=</span> <span class="n">calc</span><span class="p">.</span><span class="nf">sum</span><span class="p">(</span><span class="o">-</span><span class="mi">5</span><span class="p">,</span><span class="mi">7</span><span class="p">)</span>
-			<span class="n">expect</span><span class="p">(</span><span class="n">result</span><span class="p">).</span><span class="nf">to</span> <span class="n">eq</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>
-		<span class="k">end</span>
-
-		<span class="n">xit</span> <span class="s2">"with negative numbers"</span> <span class="k">do</span>
-			<span class="n">result</span> <span class="o">=</span> <span class="n">calc</span><span class="p">.</span><span class="nf">sum</span><span class="p">(</span><span class="o">-</span><span class="mi">5</span><span class="p">,</span><span class="o">-</span><span class="mi">7</span><span class="p">)</span>
-			<span class="n">expect</span><span class="p">(</span><span class="n">result</span><span class="p">).</span><span class="nf">to</span> <span class="n">eq</span><span class="p">(</span><span class="o">-</span><span class="mi">12</span><span class="p">)</span>
-		<span class="k">end</span>
-
-	<span class="k">end</span>
-<span class="k">end</span></code></pre></figure>
-
-<figure class="highlight"><pre><code class="language-powershell" data-lang="powershell"><span class="n">Pending:</span><span class="w"> </span><span class="p">(</span><span class="n">Failures</span><span class="w"> </span><span class="nx">listed</span><span class="w"> </span><span class="nx">here</span><span class="w"> </span><span class="nx">are</span><span class="w"> </span><span class="nx">expected</span><span class="w"> </span><span class="nx">and</span><span class="w"> </span><span class="nx">do</span><span class="w"> </span><span class="nx">not</span><span class="w"> </span><span class="nx">affect</span><span class="w"> </span><span class="nx">your</span><span class="w"> </span><span class="nx">suite</span><span class="s1">'s status)
-
-  1) Calculator#sum with negative and positive numbers
-     # Temporarily skipped with xit</span></code></pre></figure>
-
-<p>Por enquanto é só isso, nos vemos na próxima.</p>]]></content><author><name>Willian Teophilo</name></author><category term="TDD" /><category term="RSpec" /><category term="Ruby on Rails" /><summary type="html"><![CDATA[Para pularmos um item de nossos testes é necessário apenas adicionarmos o comando xit ao invés do it na descrição do teste...]]></summary></entry></feed>
+<p>Por enquanto é só isso, nos vemos na próxima.</p>]]></content><author><name>Willian Teophilo</name></author><category term="vuejs" /><summary type="html"><![CDATA[Vamos começar pela estrutura do Vuejs, a estrutura do projeto vai depender muito do template escolhido durante a criação do projeto...]]></summary></entry></feed>
