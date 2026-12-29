@@ -1,4 +1,66 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://wteophilo.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://wteophilo.github.io/" rel="alternate" type="text/html" /><updated>2026-12-28T19:08:21+00:00</updated><id>https://wteophilo.github.io/feed.xml</id><title type="html">Willian Teophilo</title><subtitle>Willian Teophilo</subtitle><author><name>Willian Teophilo</name></author><entry><title type="html">Social Network Analysis - Parte 1</title><link href="https://wteophilo.github.io/2026/12/26/sna-parte1.html" rel="alternate" type="text/html" title="Social Network Analysis - Parte 1" /><published>2026-12-26T21:41:00+00:00</published><updated>2026-12-26T21:41:00+00:00</updated><id>https://wteophilo.github.io/2026/12/26/sna-parte1</id><content type="html" xml:base="https://wteophilo.github.io/2026/12/26/sna-parte1.html"><![CDATA[<p>Recentemente, eu iniciei uma pós em Análise de Dados e IA e, bom, vou aproveitar esse momento para escrever um pouco sobre o que estou aprendendo. Como é um assunto longo e complexo, eu vou dividir esse post em outras partes.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://wteophilo.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://wteophilo.github.io/" rel="alternate" type="text/html" /><updated>2026-12-29T19:26:36+00:00</updated><id>https://wteophilo.github.io/feed.xml</id><title type="html">Willian Teophilo</title><subtitle>Willian Teophilo</subtitle><author><name>Willian Teophilo</name></author><entry><title type="html">Social Network Analysis - Degree</title><link href="https://wteophilo.github.io/2026/12/29/sna-degree.html" rel="alternate" type="text/html" title="Social Network Analysis - Degree" /><published>2026-12-29T19:06:00+00:00</published><updated>2026-12-29T19:06:00+00:00</updated><id>https://wteophilo.github.io/2026/12/29/sna-degree</id><content type="html" xml:base="https://wteophilo.github.io/2026/12/29/sna-degree.html"><![CDATA[<p>Dando continuidade ao post anterior sobre <a href="https://wteophilo.github.io/2026/12/26/sna-parte1.html">SNA</a>, hoje vou falar um pouco sobre métricas. As métricas que vou abordar hoje são:</p>
+
+<ul>
+  <li>Degree</li>
+  <li>Degree Ponderado</li>
+</ul>
+
+<p>As métricas que comentei acima são conhecidas como métricas de centralidade, ou seja, são métricas de importância de um nó em uma rede.</p>
+
+<h3 id="degree">Degree</h3>
+
+<p>Medida referente à quantidade de links que um determinado nó possui (para uma rede não direcionada).</p>
+
+<p>Para redes direcionadas:</p>
+
+<p>Out-degree: refere-se à quantidade de links que saem de um determinado nó.
+In-degree: é o número de links que o mesmo nó recebe.</p>
+
+<p>Por fim, no caso das redes direcionadas, o degree vai ser a soma do in-degree e do out-degree.</p>
+
+<h3 id="degree-ponderado-grau-ponderado">Degree Ponderado (Grau Ponderado)</h3>
+
+<p>É uma generalização do degree que leva em conta o peso dos links (quando existem).</p>
+
+<p>Exemplo de Cálculo de Degree</p>
+
+<p>Olhando para a imagem do grafo abaixo, vou calcular o degree e o degree ponderado. Lembrando que é um grafo não direcionado.</p>
+
+<p><img src="/assets/img/sna_degree/grafo.png" alt="grafo.png" /></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Degree</th>
+      <th>Degree Ponderado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A</td>
+      <td>2</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>B</td>
+      <td>2</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>C</td>
+      <td>3</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>D</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Por enquanto é só isso, nos vemos na próxima.</p>]]></content><author><name>Willian Teophilo</name></author><category term="Data Science" /><summary type="html"><![CDATA[Dando continuidade ao post anterior sobre SNA, hoje vou falar um pouco sobre métricas. As métricas que vou abordar hoje são:]]></summary></entry><entry><title type="html">Social Network Analysis - Parte 1</title><link href="https://wteophilo.github.io/2026/12/26/sna-parte1.html" rel="alternate" type="text/html" title="Social Network Analysis - Parte 1" /><published>2026-12-26T21:41:00+00:00</published><updated>2026-12-26T21:41:00+00:00</updated><id>https://wteophilo.github.io/2026/12/26/sna-parte1</id><content type="html" xml:base="https://wteophilo.github.io/2026/12/26/sna-parte1.html"><![CDATA[<p>Recentemente, eu iniciei uma pós em Análise de Dados e IA e, bom, vou aproveitar esse momento para escrever um pouco sobre o que estou aprendendo. Como é um assunto longo e complexo, eu vou dividir esse post em outras partes.</p>
 
 <p>Vou falar um pouco sobre:</p>
 
@@ -1078,69 +1140,4 @@ Pensando nisso o rspec possui o comando <strong>–format documentation</strong>
 
 <p>Assim teremos uma página html como imagem no início do nosso post.</p>
 
-<p>Por enquanto é só isso, nos vemos na próxima.</p>]]></content><author><name>Willian Teophilo</name></author><category term="TDD" /><category term="RSpec" /><category term="Ruby on Rails" /><summary type="html"><![CDATA[Sabemos que o Rspec é uma ferramenta poderosa para a realização de nossos testes, mas podemos realizar algumas configurações para entedermos melhor seus logs...]]></summary></entry><entry><title type="html">Estrutura Vuejs</title><link href="https://wteophilo.github.io/2018/05/01/estrutura-vuejs.html" rel="alternate" type="text/html" title="Estrutura Vuejs" /><published>2018-05-01T17:20:00+00:00</published><updated>2018-05-01T17:20:00+00:00</updated><id>https://wteophilo.github.io/2018/05/01/estrutura-vuejs</id><content type="html" xml:base="https://wteophilo.github.io/2018/05/01/estrutura-vuejs.html"><![CDATA[<p>Continuando nossos posts sobre o Vuejs. Esse artigo será separado em duas partes:</p>
-<ul>
-  <li>Estrutura de pastas de um projeto Vuejs</li>
-  <li>Templates webpack</li>
-</ul>
-
-<p>Caso não tenha visto o primeiro post clique <a href="https://wteophilo.github.io/2018/04/03/ola-vuejs.html">aqui</a>.</p>
-
-<h2 id="estrutura-vuejs">Estrutura Vuejs</h2>
-
-<p>Vamos começar pela estrutura do Vuejs, a estrutura do projeto vai depender muito do template escolhido durante a criação do projeto, abaixo listei as pastas ou arquivos mais comuns:</p>
-
-<ul>
-  <li>
-    <p><strong>build/</strong>
-Esse diretório contém as configurações reais do servidor de desenvolvimento e da compilação do webpack de produção.</p>
-  </li>
-  <li>
-    <p><strong>src/</strong>
-Contêm todos código fonte da sua aplicação, a estrutura de como ficarão os arquivos é da escolha do desenvolvedor… então organize com cuidado.</p>
-  </li>
-  <li>
-    <p><strong>static/</strong>:
-Diretório onde serão inseridos os arquivos estaticos(css,imagens etc) a ser processados pelo webpack, estes arquivos serão copiados diretamente no mesmo diretório em que os assets gerados pelo Werbpack, consulte qual gerenciador que você utilizará para mais detalhes.</p>
-  </li>
-  <li>
-    <p><strong>test/unit</strong>:
-Contêm arquivos relcionados aos testes unitários.</p>
-  </li>
-  <li>
-    <p><strong>test/e2e</strong>:
-Contêm arquivos testes e2e(<a href="https://vuejs-templates.github.io/webpack/e2e.html">End-to-End Testing</a>).</p>
-  </li>
-  <li>
-    <p><strong>index.html</strong>:
-Este é o template para single page. Durante o desenvolvimento e as compilações, o Webpack gera assets e URLs desses assets gerados serão automaticamente injetadas nesse modelo para renderizar o HTML final.</p>
-  </li>
-  <li>
-    <p><strong>package.json</strong>:
-Contém todas as dependências do projeto.</p>
-  </li>
-</ul>
-
-<h2 id="templates-webpack">Templates WebPack</h2>
-
-<p>Quando vamos criar um projeto vimos que podemos escolher a estrutura(template) do projeto, cada um desses templates utilizam estruturas de pasta diferente. O Vuejs utiliza como bundler tanto <a href="https://webpack.js.org/">webpack</a> quanto o <a href="http://browserify.org/">browserify</a>. Neste <a href="https://medium.freecodecamp.org/browserify-vs-webpack-b3d7ca08a0a9">link</a> existe um post comparando os templates.</p>
-
-<h3 id="tipos-templates">Tipos Templates</h3>
-
-<ul>
-  <li><a href="https://github.com/vuejs-templates/webpack">webpack</a>: É o pacote mais completo ou seja ele utiliza o webpack como bundler,possui   vue-loader com hot reload, javascript lint e testes unitários.</li>
-  <li><a href="https://github.com/vuejs-templates/webpack-simple">webpack-simple</a>: utiliza o webpack como bundler mas com menos recursos.O webpack-simple não possui hot reload, javascript lint e nem testes unitários.</li>
-  <li><a href="https://github.com/vuejs-templates/browserify">browserify</a>: usa o browserify como module bundler. Possui o vue-loader com hot reload, javascript lint e testes unitários.</li>
-  <li><a href="https://github.com/vuejs-templates/browserify-simple">browserify-simple</a>: usa o browserify como module bundler, sem hot reload, lint ou testes unitários.</li>
-  <li><a href="https://github.com/vuejs-templates/simple">simple</a>: o template mais simples, não utiliza nenhum bundle possui apenas uma única página com o Vue sendo carregado através de um endereço <a href="Content Delivery Network">CDN</a>.</li>
-</ul>
-
-<h3 id="buildjs">Build.js</h3>
-<p>Se você já conhece o Vuejs provavelmente está se perguntando porque não falei sobre o arquivo build.js, não esqueci dele apenas deixe-o por último.</p>
-
-<p>Basicamente o arquivo build.js é todo o conteúdo da pasta <strong>src</strong>, onde as páginas se transformam em javascript e assim são carregados em memória, deixando que toda alteração feita pelo desenvolvedor seja carrega e exibida em instantes.</p>
-
-<h3 id="babel">Babel</h3>
-<p>Mas quem faz essa transformação dos arquivos? O Vuejs utiliza o transpilador <a href="https://babeljs.io/">Babel</a> basicamente transcreve código escrito em ES2015(ecmascript 6) para ES5(ecmascript 5) garantindo assim compatibilidade entre os browsers.</p>
-
-<p>Por enquanto é só isso, nos vemos na próxima.</p>]]></content><author><name>Willian Teophilo</name></author><category term="vuejs" /><summary type="html"><![CDATA[Vamos começar pela estrutura do Vuejs, a estrutura do projeto vai depender muito do template escolhido durante a criação do projeto...]]></summary></entry></feed>
+<p>Por enquanto é só isso, nos vemos na próxima.</p>]]></content><author><name>Willian Teophilo</name></author><category term="TDD" /><category term="RSpec" /><category term="Ruby on Rails" /><summary type="html"><![CDATA[Sabemos que o Rspec é uma ferramenta poderosa para a realização de nossos testes, mas podemos realizar algumas configurações para entedermos melhor seus logs...]]></summary></entry></feed>
